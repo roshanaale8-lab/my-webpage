@@ -1,0 +1,67 @@
+body {
+    background-color: #f0f8ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 50px
+}
+.container {
+    padding: 50px;
+}
+h1 {
+    color: #2c3e50;
+    font-size: 80px;
+}
+h2 {
+    color:rgb(183, 137, 239);
+    font-size:hsl(from color h s l)
+}
+p {
+    color:#0d1331;
+    font-size: 25px;
+}
+button {
+    padding:10px 20px;
+    font-size: 18px;
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #7b33ef;
+}
+.profile-photo {
+    width: 500px;
+    border-radius: 50%;
+
+    margin-top: 20px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    
+.buttom-button {
+    padding: 15px 30px;
+    font-size: 16px;
+    background-color:aqua;
+    color:bisque;
+    border:none;
+    cursor: pointer;
+}
+.bottom-button hover {
+    background-color:#45a049;
+}
+.main-title {
+    font-size: 60px;
+    font: black;
+    font-style: arial;
+}
+.forum-container {
+    max-width:960px;
+    margin:auto;
+    background:#555;
+    padding:15px;
+    
+.textarea {
+    width: 100%
+    500px
+}
+}
